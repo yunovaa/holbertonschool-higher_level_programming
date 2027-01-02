@@ -4,10 +4,10 @@ import sys
 args = sys.argv
 
 if __name__ == "__main__":
-    l = len(args) - 1
-    if l == 0:
+    len_of_args = len(args) - 1
+    if len_of_args == 0:
         print("0 arguments.")
-    elif l == 1:
+    elif len_of_args == 1:
         print("1 argument:")
     else:
         print("{} arguments:".format(l))
