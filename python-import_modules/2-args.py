@@ -10,7 +10,7 @@ if __name__ == "__main__":
     elif len_of_args == 1:
         print("1 argument:")
     else:
-        print("{} arguments:".format(l))
+        print("{} arguments:".format(len_of_args))
 
     for i, arg in enumerate(args[1:], start=1):
         print(f"{i}: {arg}")
